@@ -9,7 +9,7 @@ Interactive read-along children's books and motion-book experiences built for ki
 - Website: [pageturntheater.com](https://pageturntheater.com)
 - YouTube: [@pageturntheater](https://www.youtube.com/@pageturntheater)
 - All links: [beacons.ai/pageturntheater](https://beacons.ai/pageturntheater)
-- Contact: pageturntheater@gmail.com
+- Contact: hello@pageturntheater.com
 
 
 
